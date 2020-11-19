@@ -1,0 +1,1 @@
+This is a detailed guide to building and running the app.
